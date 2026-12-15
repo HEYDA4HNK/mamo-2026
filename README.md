@@ -9,9 +9,9 @@
 
 
 
-py -m venv venv
+py -m venv venv или python -m venv venv
 
-source venv/Scripts/activate
+source venv/Scripts/activate или source venv/bin/activate
 
 
 
